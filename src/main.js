@@ -168,7 +168,7 @@ function createAmbient() {
 
 function createDateReel() {
   const reel = document.getElementById('number-reel');
-  const numbers = [1, 4, 7, 10, 13, 16, 19, 22, 25, 28];
+  const numbers = [1, 3, 6, 8, 11, 14, 17, 19, 21, 22];
   reel.innerHTML = numbers.map((number) => `<span>${number}</span>`).join('');
 }
 
@@ -313,7 +313,7 @@ const confessions = [
 function createMatrixRain() {
   const rain = document.getElementById('matrix-rain');
   rain.innerHTML = '';
-  const glyphs = 'ANHYÊUEM♡2807';
+  const glyphs = 'ANHYÊUEM♡2206';
   for (let i = 0; i < 34; i += 1) {
     const column = document.createElement('span');
     column.textContent = Array.from({ length: 18 }, () => glyphs[Math.floor(Math.random() * glyphs.length)]).join('\n');
